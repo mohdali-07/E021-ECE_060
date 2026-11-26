@@ -1,0 +1,26 @@
+=== LEADERBOARD ===
+Rank  Team   Name                   Category          Base    Pen   Final  Tech  Demo Mem
+   1  T09    SDR Spectrum Scanner   COMMUNICATION    86.00      0   86.00  8.67  8.33   4
+   2  T02    Gesture Wheelchair     EMBEDDED         85.00      0   85.00  8.50  8.50   4
+   3  T01    Smart Irrigation Node  EMBEDDED         82.33      0   82.33  8.33  8.67   3
+   4  T05    Cold Chain Tracker     IOT              80.83      0   80.83  7.67  8.67   4
+   5  T07    LoRa Mesh Messenger    COMMUNICATION    77.67      0   77.67  8.00  7.67   3
+   6  T03    Pulse Oximeter Band    EMBEDDED         77.33      0   77.33  7.67  7.67   2
+   7  T12    Micro Inverter         POWER            70.00      0   70.00  7.00  7.00   3
+   8  T13    Battery Balancer       POWER            70.00      0   70.00  7.00  7.00   3
+   9  T06    Smart Parking          IOT              84.67    -15   69.67  8.33  8.67   3
+  10  T08    Li-Fi Link             COMMUNICATION    63.33      0   63.33  6.33  6.33   2
+  11  T11    Wireless Charger       POWER            10.00    -15    0.00  1.00  1.00   3
+
+=== UNRANKED ===
+T04    Air Quality Mesh       IOT            INCOMPLETE   no score (only 2 complete sheet(s), need 3)
+T10    Solar Tracker          POWER          DISQUALIFIED final 0.00 (plagiarism flag)
+
+=== CATEGORY AWARDS ===
+EMBEDDED       T02 Gesture Wheelchair (final 85.00, overall rank 2)
+IOT            NO AWARD (2 ranked team(s), minimum 3)
+COMMUNICATION  T09 SDR Spectrum Scanner (final 86.00, overall rank 1)
+POWER          T12 Micro Inverter (final 70.00, overall rank 7)
+
+=== SPECIAL AWARDS ===
+Best Demo      T01 Smart Irrigation Node (demo avg 8.67, overall rank 3)

@@ -1,0 +1,21 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "debugpy",
+            "request": "launch",
+            "name": "Run Expo Engine",
+            "program": "${workspaceFolder}/expo_engine.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--teams", "${workspaceFolder}/teams.csv",
+                "--rubric", "${workspaceFolder}/rubric.csv",
+                "--scores", "${workspaceFolder}/scores.csv",
+                "--penalties", "${workspaceFolder}/penalties.csv"
+            ]
+        }
+    ]
+}

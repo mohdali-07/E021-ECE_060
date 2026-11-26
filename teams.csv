@@ -1,0 +1,14 @@
+team_id,name,category,members
+T01,Smart Irrigation Node,EMBEDDED,3
+T02,Gesture Wheelchair,EMBEDDED,4
+T03,Pulse Oximeter Band,EMBEDDED,2
+T04,Air Quality Mesh,IOT,3
+T05,Cold Chain Tracker,IOT,4
+T06,Smart Parking,IOT,3
+T07,LoRa Mesh Messenger,COMMUNICATION,3
+T08,Li-Fi Link,COMMUNICATION,2
+T09,SDR Spectrum Scanner,COMMUNICATION,4
+T10,Solar Tracker,POWER,3
+T11,Wireless Charger,POWER,3
+T12,Micro Inverter,POWER,3
+T13,Battery Balancer,POWER,3
